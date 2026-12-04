@@ -41,11 +41,12 @@ I studied Python and C++ as part of my IT education. That's also where I learned
 
 ### [WristPrompt](https://github.com/grassified/WristPrompt)
 
-I build WristPrompt because I want to continue an AI chat from my watch,
+I’m building WristPrompt because I want to continue an AI chat from my watch,
 keep the history on the device, and choose how I connect. I work on the watch
 app and its phone companion, including provider integrations, saving and
 restoring chats, making content readable on a small screen, and testing for
 regressions.
+
 [Releases](https://github.com/grassified/WristPrompt/releases) · [Development history](https://github.com/grassified/WristPrompt/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
 ### [EarthSona](https://github.com/grassified/EarthSona)
@@ -56,6 +57,7 @@ imagery by hearing how they change. I helped build the browser player and Studio
 and kept working on the project after the hackathon. That includes getting
 datasets to load faster and recover after errors, improving reliability on
 mobile, making export usable from the keyboard, and preparing releases.
+
 [Development history](https://github.com/grassified/EarthSona/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
 ### [BetterCallSatellite](https://github.com/Efeatagul/bettercallsatellite)
@@ -74,12 +76,14 @@ I also worked on lyrics, playlist imports and artwork, keyboard controls, and
 keeping settings and window state across restarts. My contributions include
 fixing races when saving settings, running Rust tests in CI, and writing
 architecture and Fedora installation docs.
+
 [My merged contributions](https://github.com/FrogSnot/Sunder/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
 **[SimpMusic Wear OS](https://github.com/Rahyan/SimpMusic-WearOS)** is a music
 player for watches. I fixed playlist loading so the app keeps the right set
 of tracks when preparing an offline save. I also added regression tests for download safety, including
 storage limits, cleanup, and retries.
+
 [My merged contributions](https://github.com/Rahyan/SimpMusic-WearOS/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
 ## 🧭 UHRET
