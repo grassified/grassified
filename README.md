@@ -1,6 +1,6 @@
 # ![grassified — developer and Linux tinkerer](assets/profile-header.svg)
 
-**English** · [Türkçe](https://github.com/grassified/grassified/blob/main/README.tr.md)
+**🇺🇸 English** · 🇹🇷 [Türkçe](https://github.com/grassified/grassified/blob/main/README.tr.md)
 
 I'm an IT student from Türkiye. I've been using and tinkering with Linux for
 a long time, and I like contributing to open-source projects I use myself.
@@ -10,18 +10,18 @@ a fix upstream. I care about software freedom and privacy, and I like software
 that's reliable, accessible, and runs well on modest hardware. I also want to
 be able to understand my own fixes six months later.
 
-## Things I'm interested in
+## 👀 Things I'm interested in
 
 - **Linux and hardware** · I like customizing KDE, figuring out driver issues, and keeping older machines useful. I'm also interested in what runs well on Linux, both natively and through Proton.
 - **Self-hosting and tools** · Containers, home networking, backups, and shell automation. I like figuring out when it's worth automating something. I'm also interested in practical applications of AI.
 - **Android and watches** · ROMs, ADB, and watch apps that still work when the connection drops.
 - **Music and audio** · I like open-source players, PipeWire, ListenBrainz, and experimenting with turning data into sound. I'm interested in how players are built and what keeps playback smooth.
 
-## Daily setup
+## 🖥️ Daily setup
 
 `Nobara Linux` · `KDE Plasma` · `Wayland` · `Zsh`
 
-## Languages and technologies
+## 👨‍💻 Languages and technologies
 
 **Programming and scripting**
 
@@ -37,7 +37,7 @@ I studied Python and C++ as part of my IT education. That's also where I learned
 
 ![Linux](assets/stack/linux.svg) ![Android](assets/stack/android.svg) ![Wear OS](assets/stack/wear-os.svg) ![Web](assets/stack/web.svg)
 
-## Projects I've worked on
+## 🛠️ Projects I've worked on
 
 ### [WristPrompt](https://github.com/grassified/WristPrompt)
 
@@ -65,7 +65,7 @@ prototype that puts satellite imagery, obstacle analysis, and route planning
 on one map. The idea was to help responders find other ways through when the
 usual roads might be blocked. I coordinated the team's work on the prototype.
 
-## Open-source contributions
+## ❤️ Open-source contributions
 
 **[Sunder](https://github.com/FrogSnot/Sunder)** is a desktop music player built
 with Rust and Svelte. I worked on smooth playback, seeking and fades, and on
@@ -82,7 +82,7 @@ of tracks when preparing an offline save. I also added regression tests for down
 storage limits, cleanup, and retries.
 [My merged contributions](https://github.com/Rahyan/SimpMusic-WearOS/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
-## UHRET
+## 🧭 UHRET
 
 I co-founded [UHRET](https://github.com/uhret), a student community for software,
 robotics, electronics, and hackathons. I'm its Executive Vice President. I help
@@ -91,7 +91,7 @@ through development, and keep teams in touch. I also work on the GitHub
 organization, fork synchronization, project catalogs, branding, and our
 [bilingual website](https://github.com/uhret/uhret.github.io).
 
-## Community governance
+## 👥 Community governance
 
 **[Territorial.io News Policy](https://github.com/grassified/territorial-news-policy)** ·
 As one of three News Managers, I helped write and introduce the News Station
