@@ -1,14 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="112" viewBox="0 0 384 112">
-  <rect x=".5" y=".5" width="383" height="111" rx="9" fill="#e6eedf" stroke="#83967c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="204" viewBox="0 0 580 204">
+  <title>grassified</title>
+  <desc>Developer and Linux tinkerer. Grass blades grow out of the traces of a circuit board.</desc>
 
-  <g fill="#203c30" font-family="system-ui, sans-serif">
-    <text x="22" y="56" font-size="42" font-weight="700" letter-spacing="-1.4">grassified</text>
-    <text x="24" y="86" font-size="19" font-weight="500">Linux / Wear OS / Web</text>
-  </g>
+  <rect width="580" height="204" rx="10" fill="#24392f"/>
+  <path d="M11 171H569" stroke="#61796a"/>
+  <path d="M11 180H569" stroke="#435d4e"/>
 
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M264 87h98" stroke="#83967c"/>
-    <path d="M299 87c-5-16-13-25-27-31m53 31c4-17 15-29 32-32" stroke="#71886b" stroke-width="1.5"/>
-    <path d="M310 87c-1-23-10-40-24-50m31 50c0-27 8-47 23-61m-16 61c6-13 17-19 34-22" stroke="#40694f" stroke-width="2"/>
+    <!-- The blades become traces where they meet the ground line. -->
+    <path d="M416 171c0-34-14-55-44-73m55 73c0-46-8-84-35-114m49 114c0-57 11-101 43-133m-29 133c4-42 26-75 64-90m-50 90c11-29 40-41 69-44" stroke="#a1b88d" stroke-width="2.5"/>
+    <path d="M416 171v9l12 11h50m-51-20v5l8 7h63m-57-12h92l14-14h15m-92 14 11 10h49" stroke="#7a9a82" stroke-width="1.6"/>
+    <g stroke="#bcd2ab" stroke-width="1.6">
+      <circle cx="480" cy="191" r="2.5"/>
+      <circle cx="500" cy="183" r="2.5"/>
+      <circle cx="565" cy="157" r="2.5"/>
+      <circle cx="533" cy="181" r="2.5"/>
+    </g>
+  </g>
+
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="101" fill="#f0f1df" font-size="65" font-weight="750" letter-spacing="-2">grassified</text>
+    <text x="35" y="146" fill="#d4e0bf" font-size="29" font-weight="500">Developer &amp; Linux tinkerer</text>
   </g>
 </svg>
