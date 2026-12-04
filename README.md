@@ -1,6 +1,4 @@
-![](assets/grass-mark.svg)
-
-# grassified
+# ![grassified: Linux, Wear OS, and Web](assets/profile-header.svg)
 
 I build software for Wear OS and the web, and contribute to Linux desktop apps.
 I care about reliability, performance, and accessibility in everyday use.
