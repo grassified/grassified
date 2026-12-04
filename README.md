@@ -1,47 +1,47 @@
 # ![grassified — developer and Linux tinkerer](assets/profile-header.svg)
 
-I'm an IT student from Türkiye. I like taking a computer that almost does what I
-want and figuring out how to get it the rest of the way. Linux has been part of
-that for years, from making the desktop feel like my own to following a problem
-down into a driver or a service.
+I'm an IT student from Türkiye, an open-source developer, and a longtime Linux
+tinkerer. When a computer almost does what I want, I like figuring out how to
+get it the rest of the way. Sometimes that means keeping older hardware useful.
+Sometimes it means sending a fix upstream. I care about software freedom,
+privacy, and making software reliable and accessible in everyday use. I like
+fixes I can still understand six months later, and software that feels at home
+on modest hardware.
 
-I often start with software I already use. A rough edge gives me a reason to
-learn how it works and, when I can, send a fix upstream. I value software freedom
-and privacy, and I care about whether a fix is easy to maintain, works with a
-keyboard, and holds up on slower hardware.
+## What I keep coming back to
 
-## What I like to explore
+- **Linux and hardware** · KDE customization, driver puzzles, and making old machines useful. I also like seeing what runs well on Linux, natively or through Proton.
+- **Self-hosting and tools** · Containers, home networking, backups, shell automation, and trying out AI-assisted development workflows. I like finding out which tasks are worth automating and which are easier to do by hand.
+- **Android and watches** · ROMs, ADB, and watch apps that still work when the connection drops.
+- **Music and audio** · Open-source players, PipeWire, ListenBrainz, and the occasional experiment in turning data into sound. I’m as interested in what keeps a track playing smoothly as in how a player is put together.
 
-- **Linux and keeping hardware useful.** I enjoy tuning KDE Plasma, untangling driver and peripheral problems, and seeing what an older laptop can still do. I follow Wayland and Linux desktop infrastructure, and I like experimenting with Proton and native Linux games.
-- **Systems I can run myself.** I'm curious about self-hosting, containers, networking, and how to make storage and backups dependable. I reach for the shell when a task keeps coming back.
-- **Android and wearables.** I like exploring ROMs and ADB, and building watch software where offline behavior, battery life, and small screens matter.
-- **Music and audio.** I follow open-source music clients, PipeWire, and projects like ListenBrainz. I'm interested in both the everyday details of reliable playback and the stranger question of what Earth imagery sounds like.
+## Daily setup
 
-My current setup is Nobara with KDE Plasma, Zsh, and Git. The projects below
-show what I've worked with in practice, from Kotlin on Wear OS to TypeScript
-and Web Audio in the browser and Rust in a desktop app.
+`Nobara Linux` · `KDE Plasma` · `Zsh` · `Git`
+
+Tools and platforms I've worked with in practice
+
+![Linux](assets/stack/linux.svg) ![Rust](assets/stack/rust.svg) ![Kotlin](assets/stack/kotlin.svg) ![TypeScript](assets/stack/typescript.svg) ![Android](assets/stack/android.svg) ![Git](assets/stack/git.svg)
 
 ## Things I've built
 
-**[WristPrompt](https://github.com/grassified/WristPrompt)** brings AI chat to a
-Wear OS watch. I wanted to pick up a conversation from my wrist and have a say
-in which provider I use. Chats are stored on the watch, and my work on the
-OpenRouter integration includes [photo prompts and conversation replay](https://github.com/grassified/WristPrompt/pull/55).
+**[WristPrompt](https://github.com/grassified/WristPrompt)** lets me pick up an
+AI conversation on my watch and choose which provider I use. My OpenRouter
+work includes [photo prompts and conversation replay](https://github.com/grassified/WristPrompt/pull/55).
 
-**[EarthSona](https://github.com/grassified/EarthSona)** started with Asteronix,
-a team within UHRET, at the 2026 NASA Space Apps Challenge. It uses
-sonification to explore NASA Earth imagery by mapping image patterns to music.
-I worked on [loading full-resolution datasets on demand](https://github.com/grassified/EarthSona/pull/8)
-and [keeping keyboard focus during export](https://github.com/grassified/EarthSona/pull/10).
+**[EarthSona](https://github.com/grassified/EarthSona)** turns patterns in NASA
+Earth imagery into music. We started it with Asteronix, a team within UHRET, at
+the 2026 NASA Space Apps Challenge. I worked on
+[loading data on demand](https://github.com/grassified/EarthSona/pull/8) and
+[keeping keyboard focus during export](https://github.com/grassified/EarthSona/pull/10).
 
-## Fixes I've sent upstream
+## Upstream fixes
 
-- **[Sunder](https://github.com/FrogSnot/Sunder)** · Improved [playback progress accuracy](https://github.com/FrogSnot/Sunder/pull/50) and fixed [races when saving settings](https://github.com/FrogSnot/Sunder/pull/49).
-- **[SimpMusic Wear OS](https://github.com/Rahyan/SimpMusic-WearOS)** · Fixed [offline playlist membership across paginated responses](https://github.com/Rahyan/SimpMusic-WearOS/pull/2) and added [offline download regression tests](https://github.com/Rahyan/SimpMusic-WearOS/pull/3).
+- **[Sunder](https://github.com/FrogSnot/Sunder)** · More accurate [playback progress](https://github.com/FrogSnot/Sunder/pull/50) and safer [settings saves](https://github.com/FrogSnot/Sunder/pull/49).
+- **[SimpMusic Wear OS](https://github.com/Rahyan/SimpMusic-WearOS)** · Preserved [offline playlist membership](https://github.com/Rahyan/SimpMusic-WearOS/pull/2) and added [download regression tests](https://github.com/Rahyan/SimpMusic-WearOS/pull/3).
 
-## Building with other students
+## Building together
 
 I co-founded [UHRET](https://github.com/UHRET/uhret.github.io), a student
-technology community for software, robotics, electronics, and hackathons. I
-enjoy the hands-on side of building together and sharing what comes out of it.
-One example is the [Space Apps project collection on our bilingual site](https://github.com/UHRET/uhret.github.io/pull/2).
+community for software, robotics, electronics, and hackathons. I helped share
+our [Space Apps projects on the bilingual site](https://github.com/UHRET/uhret.github.io/pull/2).

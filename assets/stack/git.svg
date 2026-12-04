@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="32" viewBox="0 0 71 32">
+  <rect x=".5" y=".5" width="70" height="31" rx="5" fill="#e4eddb" stroke="#819177"/>
+  <path d="M7 6v12m0-4c5 0 10-3 10-8M7 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" transform="translate(7 4)" fill="none" stroke="#345543" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="35" y="21" fill="#24392f" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Git</text>
+</svg>
