@@ -89,7 +89,7 @@ regresyon testleri de ekledim.
 ## UHRET
 
 Yazılım, robotik, elektronik ve hackathon'larla ilgilenen bir öğrenci topluluğu
-olan [UHRET](https://github.com/uhret)'i birlikte kurduk. İcra Başkan Yardımcısı
+olan [UHRET](https://github.com/uhret)'i birlikte kurduk. Topluluk Başkan Yardımcısı
 olarak yarışmaları araştırıp planlamaya, ekipleri koordine etmeye, projeleri
 planlamadan geliştirmeye kadar desteklemeye ve ekipler arası iletişimi sürdürmeye
 yardımcı oluyorum. GitHub organizasyonu, fork senkronizasyonu, proje katalogları,
