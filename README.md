@@ -43,9 +43,10 @@ I studied Python and C++ as part of my IT education. That's also where I learned
 
 I’m building WristPrompt because I want to continue an AI chat from my watch,
 keep the history on the device, and choose how I connect. I work on the watch
-app and its phone companion, including provider integrations, saving and
-restoring chats, making content readable on a small screen, and testing for
-regressions.
+app and its phone companion. When I add a provider, I aim to keep its settings
+and credentials separate and leave the choice to connect with the user. I also
+work on saving and restoring chats, making content readable on a small screen,
+and testing for regressions.
 
 [Releases](https://github.com/grassified/WristPrompt/releases) · [Development history](https://github.com/grassified/WristPrompt/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
@@ -70,9 +71,10 @@ usual roads might be blocked. I coordinated the team's work on the prototype.
 ## ❤️ Open-source contributions
 
 **[Sunder](https://github.com/FrogSnot/Sunder)** is a desktop music player built
-with Rust and Svelte. I worked on smooth playback, seeking and fades, and on
-getting it to work with Linux media controls through MPRIS and the system tray.
-I also worked on lyrics, playlist imports and artwork, keyboard controls, and
+with Rust and Svelte. I worked on smooth playback, seeking and fades, and
+keeping your place in a track when the audio device recovers. I also helped
+integrate Linux media controls through MPRIS and the system tray.
+I worked on lyrics, playlist imports and artwork, keyboard controls, and
 keeping settings and window state across restarts. My contributions include
 fixing races when saving settings, running Rust tests in CI, and writing
 architecture and Fedora installation docs.
@@ -80,20 +82,39 @@ architecture and Fedora installation docs.
 [My merged contributions](https://github.com/FrogSnot/Sunder/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
 
 **[SimpMusic Wear OS](https://github.com/Rahyan/SimpMusic-WearOS)** is a music
-player for watches. I fixed playlist loading so the app keeps the right set
-of tracks when preparing an offline save. I also added regression tests for download safety, including
-storage limits, cleanup, and retries.
+player for watches. I worked on keeping the right tracks in offline playlists,
+making downloads more reliable, and keeping song details on the watch. I
+helped the app reject invalid sessions on startup and keep usable stream
+options available after temporary playback errors. I also added regression
+tests for storage limits, cleanup, and retries.
 
 [My merged contributions](https://github.com/Rahyan/SimpMusic-WearOS/pulls?q=is%3Apr+author%3Agrassified+is%3Amerged)
+
+**[Lean11](https://github.com/solisinvictum/lean11)** is a Rust tool for
+customizing Windows installation images. I helped make ISO builds safer by
+protecting existing files during staging and publication. I also worked on
+stopping builds when AppX servicing fails, so the last valid checkpoint is
+preserved and a partially serviced image can't be published as a successful
+build. I wrote regression tests for these fixes and checked them across
+operating systems.
+
+[Release notes · v0.4.1](https://github.com/solisinvictum/lean11/releases/tag/v0.4.1) · [v0.4.3](https://github.com/solisinvictum/lean11/releases/tag/v0.4.3)
 
 ## 🧭 UHRET
 
 I co-founded [UHRET](https://github.com/uhret), a student community for software,
 robotics, electronics, and hackathons. I'm its Executive Vice President. I help
-find and plan competitions, coordinate teams, support projects from planning
-through development, and keep teams in touch. I also work on the GitHub
-organization, fork synchronization, project catalogs, branding, and our
-[bilingual website](https://github.com/uhret/uhret.github.io).
+organize our working teams, coordinate student teams preparing for competitions,
+and support projects from planning through development. I look for hackathons
+and tech events, help with membership and team communication, and support
+sponsorship research and outreach.
+
+I help build and maintain our [bilingual website](https://github.com/uhret/uhret.github.io).
+I work on how it's put together, how it works on phones, accessibility, speed,
+and how people find it in search. I also help with our visual identity, event
+calendar, and how we present our teams and projects. On GitHub, I help organize
+our repositories, maintain the project catalog, and keep forks in sync
+automatically.
 
 ## 👥 Community governance
 
